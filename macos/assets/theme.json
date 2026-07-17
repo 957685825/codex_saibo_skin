@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "neon-drive-refined",
+  "name": "NEON DRIVE · 赛博座舱",
+  "brandSubtitle": "CODEX CYBER EDITION",
+  "tagline": "让灵感穿过霓虹，驶入未来。",
+  "projectPrefix": "PROJECT  ·  ",
+  "projectLabel": "◇  选择项目",
+  "statusText": "SYSTEM ONLINE",
+  "quote": "BUILT FOR THE FUTURE",
+  "image": "cyber-roadster-refined.png",
+  "colors": {
+    "background": "#070809",
+    "panel": "#0D0F11",
+    "panelAlt": "#151719",
+    "accent": "#00E5FF",
+    "accentAlt": "#9FF7FF",
+    "secondary": "#78C9D5",
+    "highlight": "#FF3D9A",
+    "text": "#EEFCFF",
+    "muted": "#8297A3",
+    "line": "rgba(0, 229, 255, .22)"
+  }
+}
